@@ -1,0 +1,28 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Israel Friday", email = "iykeprince48@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.44.22",
+    "botocore[crt]>=1.44.22",
+    "exceptiongroup>=1.3.2",
+    "fastapi>=0.166.0",
+    "mangum>=0.22.0",
+    "openai>=3.66.0",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

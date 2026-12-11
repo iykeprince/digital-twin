@@ -1,0 +1,21 @@
+lambda-deployment.zip
+lambda-package/
+
+# Ignore the .env file containing sensitive information
+.env
+.env.*
+!.env.example
+
+# Terraform
+*.tfstate
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+
+# Backend
+backend/__pycache__/
+
+# Frontend
+.next/
+out/
+node_modules/
